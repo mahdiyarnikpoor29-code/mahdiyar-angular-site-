@@ -1,0 +1,11 @@
+[build]
+  command = "ng build --configuration production"
+  # Default output directory for Angular 17+. 
+  # Note: Check your 'dist' folder after build. If the project name is different, 
+  # update 'novel-mate' to match your actual project folder name.
+  publish = "dist/novel-mate/browser"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

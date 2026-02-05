@@ -1,0 +1,7 @@
+{
+  "name": "Mahdiyar & Mohammad Saleh App",
+  "description": "A collaborative novel writing platform for Mahdiyar and Mohammad Saleh.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
